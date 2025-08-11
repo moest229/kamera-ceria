@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kamera Ceria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📸 Kamera Ceria & Lucu</h1>
+
+  <div class="camera-container">
+    <video id="video" autoplay></video>
+    <button id="snap">📷 Ambil Foto</button>
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <h2>🎨 Pilih Filter</h2>
+  <div class="filters">
+    <button onclick="applyFilter('none')">Tanpa Filter</button>
+    <button onclick="applyFilter('grayscale(100%)')">Hitam Putih</button>
+    <button onclick="applyFilter('sepia(100%)')">Sepia</button>
+    <button onclick="applyFilter('invert(100%)')">Negatif</button>
+    <button onclick="applyFilter('hue-rotate(90deg)')">Pelangi</button>
+    <button onclick="applyFilter('brightness(150%)')">Cerah</button>
+  </div>
+
+  <h2>🖼️ Pilih Bingkai</h2>
+  <div class="frames">
+    <button onclick="setFrame('none')">Tanpa Bingkai</button>
+    <button onclick="setFrame('stars')">⭐ Bintang</button>
+    <button onclick="setFrame('hearts')">❤️ Hati</button>
+    <button onclick="setFrame('rainbow')">🌈 Pelangi</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
